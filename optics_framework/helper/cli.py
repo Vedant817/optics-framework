@@ -22,6 +22,8 @@ def _abort_on_import_error(exc: ImportError, *, during_dispatch: bool = False) -
 try:
     from optics_framework.helper.initialize import available_templates
     from optics_framework.helper.version import VERSION
+    from pydantic import BaseModel
+
     from optics_framework.common.runner.event_stream import OutputMode
     from optics_framework.helper.autocompletion import update_shell_rc
     from optics_framework.helper.onboarding import welcome, is_first_run, mark_onboarded
